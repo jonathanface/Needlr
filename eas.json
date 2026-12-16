@@ -5,6 +5,7 @@
   },
   "build": {
     "staging": {
+      "node": "22.24.0",
       "env": {
         "EXPO_PUBLIC_APP_ENV": "staging"
       },
@@ -14,6 +15,7 @@
       }
     },
     "production": {
+      "node": "22.24.0",
       "env": {
         "EXPO_PUBLIC_APP_ENV": "production"
       },
